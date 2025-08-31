@@ -10,7 +10,7 @@ class SwapiBaseSerializer(serializers.Serializer):
 
     created = serializers.DateTimeField()
     edited = serializers.DateTimeField()
-    url = serializers.URLField()
+    url = serializers.URLField(source='external_id')
 
     def validate_url(self, url):
         """Converts a SWAPI entity url to an integer identifier
@@ -49,6 +49,9 @@ class SwapiFilmSerializer(SwapiBaseSerializer):
 
     def validate_characters(self, urls):
         return self.generic_url_list_validation(urls, 'characters')
+
+    def validate_starships(self, urls):
+        return self.generic_url_list_validation(urls, 'starships')
 
 
 class SwapiCharacterSerializer(SwapiBaseSerializer):

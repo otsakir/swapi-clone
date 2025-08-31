@@ -26,16 +26,15 @@ class SwapiImporter:
 
         return validated_films_data
 
-    def import_films(self):
+    def import_films(self, validated_films_data):
 
-        validated_films_data = self.fetch_films()
         for film_data in validated_films_data:
             data_copy = film_data.copy()
             # we'll deal with relations later on
             data_copy.pop('characters')
             data_copy.pop('starships')
-            external_id = data_copy.pop('url')
-            film = Film(**data_copy, external_id=external_id)
+            # external_id = data_copy.pop('url')
+            film = Film(**data_copy)
             film.save()
 
     def fetch_characters(self):
@@ -57,16 +56,15 @@ class SwapiImporter:
 
         return validated_characters_data
 
-    def import_characters(self):
+    def import_characters(self, validated_characters_data):
 
-        validated_characters_data = self.fetch_characters()
         for character_data in validated_characters_data:
             data_copy = character_data.copy()
             # we'll deal with relations later on
             data_copy.pop('films')
             data_copy.pop('starships')
-            external_id = data_copy.pop('url')
-            character = Character(**data_copy, external_id=external_id)
+            # external_id = data_copy.pop('url')
+            character = Character(**data_copy)
             character.save()
 
     def fetch_starships(self):
@@ -88,14 +86,18 @@ class SwapiImporter:
 
         return validated_starships_data
 
-    def import_starships(self):
+    def import_starships(self, validated_starships_data):
 
-        validated_starships_data = self.fetch_starships()
         for starship_data in validated_starships_data:
             data_copy = starship_data.copy()
             # we'll deal with relations later on
             data_copy.pop('films')
             data_copy.pop('pilots')
-            external_id = data_copy.pop('url')
-            starship = Starship(**data_copy, external_id=external_id)
+            # external_id = data_copy.pop('url')
+            starship = Starship(**data_copy)
             starship.save()
+
+
+    # def get_characters_for_film(self, film_id, characters):
+    #     for character in characters:
+    #         character.
