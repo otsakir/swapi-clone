@@ -5,3 +5,4 @@ djangorestframework==3.16.1
 Markdown==3.8.2
 sqlparse==0.5.3
 typing_extensions==4.15.0
+requests~=2.32.5
