@@ -1,8 +1,8 @@
 from django.http import HttpResponse
-from django.shortcuts import render
-
+from rest_framework.viewsets import ModelViewSet
 from .services import SwapiImporter
 from .models import Film, Character, Starship
+from api.serializers.restapi import CharacterSerializer, FilmSerializer, StarshipSerializer
 
 
 def clone_data(request):
@@ -41,3 +41,18 @@ def clone_data(request):
         character.starships.add(*character_starships)
 
     return HttpResponse()
+
+
+class CharacterViewSet(ModelViewSet):
+    queryset = Character.objects.all()
+    serializer_class = CharacterSerializer
+
+
+class FilmViewSet(ModelViewSet):
+    queryset = Film.objects.all()
+    serializer_class = FilmSerializer
+
+
+class StarshipViewSet(ModelViewSet):
+    queryset = Starship.objects.all()
+    serializer_class = StarshipSerializer
