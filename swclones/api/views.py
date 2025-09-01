@@ -3,6 +3,7 @@ from rest_framework.viewsets import ModelViewSet
 from .services import SwapiImporter
 from .models import Film, Character, Starship
 from api.serializers.restapi import CharacterSerializer, FilmSerializer, StarshipSerializer
+from rest_framework import filters
 
 
 def clone_data(request):
@@ -46,13 +47,19 @@ def clone_data(request):
 class CharacterViewSet(ModelViewSet):
     queryset = Character.objects.all()
     serializer_class = CharacterSerializer
+    filter_backends = [filters.SearchFilter]
+    search_fields = ['name']
 
 
 class FilmViewSet(ModelViewSet):
     queryset = Film.objects.all()
     serializer_class = FilmSerializer
+    filter_backends = [filters.SearchFilter]
+    search_fields = ['title']
 
 
 class StarshipViewSet(ModelViewSet):
     queryset = Starship.objects.all()
     serializer_class = StarshipSerializer
+    filter_backends = [filters.SearchFilter]
+    search_fields = ['name']
