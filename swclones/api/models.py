@@ -30,7 +30,6 @@ class Character(models.Model):
 
     created = models.DateTimeField()
     edited = models.DateTimeField()
-    # homeworld = models.CharField(max_length=100)  # TODO: copy the name of the home planet ?
 
     # films - MxN relation
     starships = models.ManyToManyField('Starship', related_name='pilots', blank=True)

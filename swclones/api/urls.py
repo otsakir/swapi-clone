@@ -1,6 +1,7 @@
 from django.urls import path
 from .views import clone_data, CharacterViewSet, FilmViewSet, StarshipViewSet
 from rest_framework.routers import SimpleRouter, Route
+from drf_spectacular.views import SpectacularAPIView, SpectacularRedocView, SpectacularSwaggerView
 
 
 class ReadOnlyRouter(SimpleRouter):
@@ -28,5 +29,8 @@ router.register('films', FilmViewSet)
 router.register('starships', StarshipViewSet)
 
 urlpatterns = [
-    path('api/clone/', clone_data, name='clone-data'),
+    path('clone/', clone_data, name='clone-data'),
+    path('schema/', SpectacularAPIView.as_view(), name='schema'),
+    path('schema/docs/', SpectacularSwaggerView.as_view(url_name='schema'), name='swagger-ui'),
+    # path('schema/redoc/', SpectacularRedocView.as_view(url_name='schema'), name='redoc'),
 ] + router.urls

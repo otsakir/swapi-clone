@@ -33,7 +33,6 @@ class SwapiImporter:
             # we'll deal with relations later on
             data_copy.pop('characters')
             data_copy.pop('starships')
-            # external_id = data_copy.pop('url')
             film = Film(**data_copy)
             film.save()
 
@@ -63,7 +62,6 @@ class SwapiImporter:
             # we'll deal with relations later on
             data_copy.pop('films')
             data_copy.pop('starships')
-            # external_id = data_copy.pop('url')
             character = Character(**data_copy)
             character.save()
 
@@ -93,11 +91,6 @@ class SwapiImporter:
             # we'll deal with relations later on
             data_copy.pop('films')
             data_copy.pop('pilots')
-            # external_id = data_copy.pop('url')
             starship = Starship(**data_copy)
             starship.save()
 
-
-    # def get_characters_for_film(self, film_id, characters):
-    #     for character in characters:
-    #         character.
