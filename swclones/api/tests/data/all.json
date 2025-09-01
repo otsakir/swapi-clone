@@ -1,0 +1,2650 @@
+[
+{
+  "model": "api.film",
+  "pk": 1,
+  "fields": {
+    "external_id": 1,
+    "title": "A New Hope",
+    "episode_id": 4,
+    "opening_crawl": "It is a period of civil war.\r\nRebel spaceships, striking\r\nfrom a hidden base, have won\r\ntheir first victory against\r\nthe evil Galactic Empire.\r\n\r\nDuring the battle, Rebel\r\nspies managed to steal secret\r\nplans to the Empire's\r\nultimate weapon, the DEATH\r\nSTAR, an armored space\r\nstation with enough power\r\nto destroy an entire planet.\r\n\r\nPursued by the Empire's\r\nsinister agents, Princess\r\nLeia races home aboard her\r\nstarship, custodian of the\r\nstolen plans that can save her\r\npeople and restore\r\nfreedom to the galaxy....",
+    "director": "George Lucas",
+    "producer": "Gary Kurtz, Rick McCallum",
+    "release_date": "1977-05-25",
+    "created": "2014-12-10T14:23:31.880Z",
+    "edited": "2014-12-20T19:49:45.256Z",
+    "characters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      80
+    ],
+    "starships": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  }
+},
+{
+  "model": "api.film",
+  "pk": 2,
+  "fields": {
+    "external_id": 2,
+    "title": "The Empire Strikes Back",
+    "episode_id": 5,
+    "opening_crawl": "It is a dark time for the\r\nRebellion. Although the Death\r\nStar has been destroyed,\r\nImperial troops have driven the\r\nRebel forces from their hidden\r\nbase and pursued them across\r\nthe galaxy.\r\n\r\nEvading the dreaded Imperial\r\nStarfleet, a group of freedom\r\nfighters led by Luke Skywalker\r\nhas established a new secret\r\nbase on the remote ice world\r\nof Hoth.\r\n\r\nThe evil lord Darth Vader,\r\nobsessed with finding young\r\nSkywalker, has dispatched\r\nthousands of remote probes into\r\nthe far reaches of space....",
+    "director": "Irvin Kershner",
+    "producer": "Gary Kurtz, Rick McCallum",
+    "release_date": "1980-05-17",
+    "created": "2014-12-12T11:26:24.656Z",
+    "edited": "2014-12-15T13:07:53.386Z",
+    "characters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      13,
+      14,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "starships": [
+      2,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  }
+},
+{
+  "model": "api.film",
+  "pk": 3,
+  "fields": {
+    "external_id": 3,
+    "title": "Return of the Jedi",
+    "episode_id": 6,
+    "opening_crawl": "Luke Skywalker has returned to\r\nhis home planet of Tatooine in\r\nan attempt to rescue his\r\nfriend Han Solo from the\r\nclutches of the vile gangster\r\nJabba the Hutt.\r\n\r\nLittle does Luke know that the\r\nGALACTIC EMPIRE has secretly\r\nbegun construction on a new\r\narmored space station even\r\nmore powerful than the first\r\ndreaded Death Star.\r\n\r\nWhen completed, this ultimate\r\nweapon will spell certain doom\r\nfor the small band of rebels\r\nstruggling to restore freedom\r\nto the galaxy...",
+    "director": "Richard Marquand",
+    "producer": "Howard G. Kazanjian, George Lucas, Rick McCallum",
+    "release_date": "1983-05-25",
+    "created": "2014-12-18T10:39:33.255Z",
+    "edited": "2014-12-20T09:48:37.462Z",
+    "characters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      10,
+      13,
+      14,
+      16,
+      17,
+      19,
+      20,
+      21,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      44
+    ],
+    "starships": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      9,
+      10,
+      12,
+      13,
+      14,
+      15,
+      16
+    ]
+  }
+},
+{
+  "model": "api.film",
+  "pk": 4,
+  "fields": {
+    "external_id": 4,
+    "title": "The Phantom Menace",
+    "episode_id": 1,
+    "opening_crawl": "Turmoil has engulfed the\r\nGalactic Republic. The taxation\r\nof trade routes to outlying star\r\nsystems is in dispute.\r\n\r\nHoping to resolve the matter\r\nwith a blockade of deadly\r\nbattleships, the greedy Trade\r\nFederation has stopped all\r\nshipping to the small planet\r\nof Naboo.\r\n\r\nWhile the Congress of the\r\nRepublic endlessly debates\r\nthis alarming chain of events,\r\nthe Supreme Chancellor has\r\nsecretly dispatched two Jedi\r\nKnights, the guardians of\r\npeace and justice in the\r\ngalaxy, to settle the conflict....",
+    "director": "George Lucas",
+    "producer": "Rick McCallum",
+    "release_date": "1999-05-19",
+    "created": "2014-12-19T16:52:55.740Z",
+    "edited": "2014-12-20T10:54:07.216Z",
+    "characters": [
+      2,
+      3,
+      10,
+      11,
+      16,
+      19,
+      20,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "starships": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  }
+},
+{
+  "model": "api.film",
+  "pk": 5,
+  "fields": {
+    "external_id": 5,
+    "title": "Attack of the Clones",
+    "episode_id": 2,
+    "opening_crawl": "There is unrest in the Galactic\r\nSenate. Several thousand solar\r\nsystems have declared their\r\nintentions to leave the Republic.\r\n\r\nThis separatist movement,\r\nunder the leadership of the\r\nmysterious Count Dooku, has\r\nmade it difficult for the limited\r\nnumber of Jedi Knights to maintain \r\npeace and order in the galaxy.\r\n\r\nSenator Amidala, the former\r\nQueen of Naboo, is returning\r\nto the Galactic Senate to vote\r\non the critical issue of creating\r\nan ARMY OF THE REPUBLIC\r\nto assist the overwhelmed\r\nJedi....",
+    "director": "George Lucas",
+    "producer": "Rick McCallum",
+    "release_date": "2002-05-16",
+    "created": "2014-12-20T10:57:57.886Z",
+    "edited": "2014-12-20T20:18:48.516Z",
+    "characters": [
+      2,
+      3,
+      6,
+      7,
+      10,
+      11,
+      19,
+      20,
+      21,
+      32,
+      34,
+      35,
+      39,
+      42,
+      45,
+      50,
+      51,
+      52,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      81
+    ],
+    "starships": [
+      11,
+      18,
+      19,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ]
+  }
+},
+{
+  "model": "api.film",
+  "pk": 6,
+  "fields": {
+    "external_id": 6,
+    "title": "Revenge of the Sith",
+    "episode_id": 3,
+    "opening_crawl": "War! The Republic is crumbling\r\nunder attacks by the ruthless\r\nSith Lord, Count Dooku.\r\nThere are heroes on both sides.\r\nEvil is everywhere.\r\n\r\nIn a stunning move, the\r\nfiendish droid leader, General\r\nGrievous, has swept into the\r\nRepublic capital and kidnapped\r\nChancellor Palpatine, leader of\r\nthe Galactic Senate.\r\n\r\nAs the Separatist Droid Army\r\nattempts to flee the besieged\r\ncapital with their valuable\r\nhostage, two Jedi Knights lead a\r\ndesperate mission to rescue the\r\ncaptive Chancellor....",
+    "director": "George Lucas",
+    "producer": "Rick McCallum",
+    "release_date": "2005-05-19",
+    "created": "2014-12-20T18:49:38.403Z",
+    "edited": "2014-12-20T20:47:52.073Z",
+    "characters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13,
+      19,
+      20,
+      32,
+      34,
+      45,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      57,
+      62,
+      63,
+      66,
+      67,
+      74,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "starships": [
+      1,
+      18,
+      24,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 1,
+  "fields": {
+    "external_id": 1,
+    "name": "Luke Skywalker",
+    "height": "172",
+    "mass": "77",
+    "hair_color": "blond",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "19BBY",
+    "gender": "male",
+    "created": "2014-12-09T13:50:51.644Z",
+    "edited": "2014-12-20T21:17:56.891Z",
+    "starships": [
+      7,
+      12
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 2,
+  "fields": {
+    "external_id": 2,
+    "name": "C-3PO",
+    "height": "167",
+    "mass": "75",
+    "hair_color": "n/a",
+    "skin_color": "gold",
+    "eye_color": "yellow",
+    "birth_year": "112BBY",
+    "gender": "n/a",
+    "created": "2014-12-10T15:10:51.357Z",
+    "edited": "2014-12-20T21:17:50.309Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 3,
+  "fields": {
+    "external_id": 3,
+    "name": "R2-D2",
+    "height": "96",
+    "mass": "32",
+    "hair_color": "n/a",
+    "skin_color": "white, blue",
+    "eye_color": "red",
+    "birth_year": "33BBY",
+    "gender": "n/a",
+    "created": "2014-12-10T15:11:50.376Z",
+    "edited": "2014-12-20T21:17:50.311Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 4,
+  "fields": {
+    "external_id": 4,
+    "name": "Darth Vader",
+    "height": "202",
+    "mass": "136",
+    "hair_color": "none",
+    "skin_color": "white",
+    "eye_color": "yellow",
+    "birth_year": "41.9BBY",
+    "gender": "male",
+    "created": "2014-12-10T15:18:20.704Z",
+    "edited": "2014-12-20T21:17:50.313Z",
+    "starships": [
+      8
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 5,
+  "fields": {
+    "external_id": 5,
+    "name": "Leia Organa",
+    "height": "150",
+    "mass": "49",
+    "hair_color": "brown",
+    "skin_color": "light",
+    "eye_color": "brown",
+    "birth_year": "19BBY",
+    "gender": "female",
+    "created": "2014-12-10T15:20:09.791Z",
+    "edited": "2014-12-20T21:17:50.315Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 6,
+  "fields": {
+    "external_id": 6,
+    "name": "Owen Lars",
+    "height": "178",
+    "mass": "120",
+    "hair_color": "brown, grey",
+    "skin_color": "light",
+    "eye_color": "blue",
+    "birth_year": "52BBY",
+    "gender": "male",
+    "created": "2014-12-10T15:52:14.024Z",
+    "edited": "2014-12-20T21:17:50.317Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 7,
+  "fields": {
+    "external_id": 7,
+    "name": "Beru Whitesun lars",
+    "height": "165",
+    "mass": "75",
+    "hair_color": "brown",
+    "skin_color": "light",
+    "eye_color": "blue",
+    "birth_year": "47BBY",
+    "gender": "female",
+    "created": "2014-12-10T15:53:41.121Z",
+    "edited": "2014-12-20T21:17:50.319Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 8,
+  "fields": {
+    "external_id": 8,
+    "name": "R5-D4",
+    "height": "97",
+    "mass": "32",
+    "hair_color": "n/a",
+    "skin_color": "white, red",
+    "eye_color": "red",
+    "birth_year": "unknown",
+    "gender": "n/a",
+    "created": "2014-12-10T15:57:50.959Z",
+    "edited": "2014-12-20T21:17:50.321Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 9,
+  "fields": {
+    "external_id": 9,
+    "name": "Biggs Darklighter",
+    "height": "183",
+    "mass": "84",
+    "hair_color": "black",
+    "skin_color": "light",
+    "eye_color": "brown",
+    "birth_year": "24BBY",
+    "gender": "male",
+    "created": "2014-12-10T15:59:50.509Z",
+    "edited": "2014-12-20T21:17:50.323Z",
+    "starships": [
+      7
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 10,
+  "fields": {
+    "external_id": 10,
+    "name": "Obi-Wan Kenobi",
+    "height": "182",
+    "mass": "77",
+    "hair_color": "auburn, white",
+    "skin_color": "fair",
+    "eye_color": "blue-gray",
+    "birth_year": "57BBY",
+    "gender": "male",
+    "created": "2014-12-10T16:16:29.192Z",
+    "edited": "2014-12-20T21:17:50.325Z",
+    "starships": [
+      24,
+      28,
+      31,
+      32,
+      35
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 11,
+  "fields": {
+    "external_id": 11,
+    "name": "Anakin Skywalker",
+    "height": "188",
+    "mass": "84",
+    "hair_color": "blond",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "41.9BBY",
+    "gender": "male",
+    "created": "2014-12-10T16:20:44.310Z",
+    "edited": "2014-12-20T21:17:50.327Z",
+    "starships": [
+      19,
+      28,
+      32
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 12,
+  "fields": {
+    "external_id": 12,
+    "name": "Wilhuff Tarkin",
+    "height": "180",
+    "mass": "unknown",
+    "hair_color": "auburn, grey",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "64BBY",
+    "gender": "male",
+    "created": "2014-12-10T16:26:56.138Z",
+    "edited": "2014-12-20T21:17:50.330Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 13,
+  "fields": {
+    "external_id": 13,
+    "name": "Chewbacca",
+    "height": "228",
+    "mass": "112",
+    "hair_color": "brown",
+    "skin_color": "unknown",
+    "eye_color": "blue",
+    "birth_year": "200BBY",
+    "gender": "male",
+    "created": "2014-12-10T16:42:45.066Z",
+    "edited": "2014-12-20T21:17:50.332Z",
+    "starships": [
+      5,
+      12
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 14,
+  "fields": {
+    "external_id": 14,
+    "name": "Han Solo",
+    "height": "180",
+    "mass": "80",
+    "hair_color": "brown",
+    "skin_color": "fair",
+    "eye_color": "brown",
+    "birth_year": "29BBY",
+    "gender": "male",
+    "created": "2014-12-10T16:49:14.582Z",
+    "edited": "2014-12-20T21:17:50.334Z",
+    "starships": [
+      5,
+      12
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 15,
+  "fields": {
+    "external_id": 15,
+    "name": "Greedo",
+    "height": "173",
+    "mass": "74",
+    "hair_color": "n/a",
+    "skin_color": "green",
+    "eye_color": "black",
+    "birth_year": "44BBY",
+    "gender": "male",
+    "created": "2014-12-10T17:03:30.334Z",
+    "edited": "2014-12-20T21:17:50.336Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 16,
+  "fields": {
+    "external_id": 16,
+    "name": "Jabba Desilijic Tiure",
+    "height": "175",
+    "mass": "1,358",
+    "hair_color": "n/a",
+    "skin_color": "green-tan, brown",
+    "eye_color": "orange",
+    "birth_year": "600BBY",
+    "gender": "hermaphrodite",
+    "created": "2014-12-10T17:11:31.638Z",
+    "edited": "2014-12-20T21:17:50.338Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 17,
+  "fields": {
+    "external_id": 18,
+    "name": "Wedge Antilles",
+    "height": "170",
+    "mass": "77",
+    "hair_color": "brown",
+    "skin_color": "fair",
+    "eye_color": "hazel",
+    "birth_year": "21BBY",
+    "gender": "male",
+    "created": "2014-12-12T11:08:06.469Z",
+    "edited": "2014-12-20T21:17:50.341Z",
+    "starships": [
+      7
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 18,
+  "fields": {
+    "external_id": 19,
+    "name": "Jek Tono Porkins",
+    "height": "180",
+    "mass": "110",
+    "hair_color": "brown",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-12T11:16:56.569Z",
+    "edited": "2014-12-20T21:17:50.343Z",
+    "starships": [
+      7
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 19,
+  "fields": {
+    "external_id": 20,
+    "name": "Yoda",
+    "height": "66",
+    "mass": "17",
+    "hair_color": "white",
+    "skin_color": "green",
+    "eye_color": "brown",
+    "birth_year": "896BBY",
+    "gender": "male",
+    "created": "2014-12-15T12:26:01.042Z",
+    "edited": "2014-12-20T21:17:50.345Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 20,
+  "fields": {
+    "external_id": 21,
+    "name": "Palpatine",
+    "height": "170",
+    "mass": "75",
+    "hair_color": "grey",
+    "skin_color": "pale",
+    "eye_color": "yellow",
+    "birth_year": "82BBY",
+    "gender": "male",
+    "created": "2014-12-15T12:48:05.971Z",
+    "edited": "2014-12-20T21:17:50.347Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 21,
+  "fields": {
+    "external_id": 22,
+    "name": "Boba Fett",
+    "height": "183",
+    "mass": "78.2",
+    "hair_color": "black",
+    "skin_color": "fair",
+    "eye_color": "brown",
+    "birth_year": "31.5BBY",
+    "gender": "male",
+    "created": "2014-12-15T12:49:32.457Z",
+    "edited": "2014-12-20T21:17:50.349Z",
+    "starships": [
+      11
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 22,
+  "fields": {
+    "external_id": 23,
+    "name": "IG-88",
+    "height": "200",
+    "mass": "140",
+    "hair_color": "none",
+    "skin_color": "metal",
+    "eye_color": "red",
+    "birth_year": "15BBY",
+    "gender": "none",
+    "created": "2014-12-15T12:51:10.076Z",
+    "edited": "2014-12-20T21:17:50.351Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 23,
+  "fields": {
+    "external_id": 24,
+    "name": "Bossk",
+    "height": "190",
+    "mass": "113",
+    "hair_color": "none",
+    "skin_color": "green",
+    "eye_color": "red",
+    "birth_year": "53BBY",
+    "gender": "male",
+    "created": "2014-12-15T12:53:49.297Z",
+    "edited": "2014-12-20T21:17:50.355Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 24,
+  "fields": {
+    "external_id": 25,
+    "name": "Lando Calrissian",
+    "height": "177",
+    "mass": "79",
+    "hair_color": "black",
+    "skin_color": "dark",
+    "eye_color": "brown",
+    "birth_year": "31BBY",
+    "gender": "male",
+    "created": "2014-12-15T12:56:32.683Z",
+    "edited": "2014-12-20T21:17:50.357Z",
+    "starships": [
+      5
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 25,
+  "fields": {
+    "external_id": 26,
+    "name": "Lobot",
+    "height": "175",
+    "mass": "79",
+    "hair_color": "none",
+    "skin_color": "light",
+    "eye_color": "blue",
+    "birth_year": "37BBY",
+    "gender": "male",
+    "created": "2014-12-15T13:01:57.178Z",
+    "edited": "2014-12-20T21:17:50.359Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 26,
+  "fields": {
+    "external_id": 27,
+    "name": "Ackbar",
+    "height": "180",
+    "mass": "83",
+    "hair_color": "none",
+    "skin_color": "brown mottle",
+    "eye_color": "orange",
+    "birth_year": "41BBY",
+    "gender": "male",
+    "created": "2014-12-18T11:07:50.584Z",
+    "edited": "2014-12-20T21:17:50.362Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 27,
+  "fields": {
+    "external_id": 28,
+    "name": "Mon Mothma",
+    "height": "150",
+    "mass": "unknown",
+    "hair_color": "auburn",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "48BBY",
+    "gender": "female",
+    "created": "2014-12-18T11:12:38.895Z",
+    "edited": "2014-12-20T21:17:50.364Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 28,
+  "fields": {
+    "external_id": 29,
+    "name": "Arvel Crynyd",
+    "height": "unknown",
+    "mass": "unknown",
+    "hair_color": "brown",
+    "skin_color": "fair",
+    "eye_color": "brown",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-18T11:16:33.020Z",
+    "edited": "2014-12-20T21:17:50.367Z",
+    "starships": [
+      15
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 29,
+  "fields": {
+    "external_id": 30,
+    "name": "Wicket Systri Warrick",
+    "height": "88",
+    "mass": "20",
+    "hair_color": "brown",
+    "skin_color": "brown",
+    "eye_color": "brown",
+    "birth_year": "8BBY",
+    "gender": "male",
+    "created": "2014-12-18T11:21:58.954Z",
+    "edited": "2014-12-20T21:17:50.369Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 30,
+  "fields": {
+    "external_id": 31,
+    "name": "Nien Nunb",
+    "height": "160",
+    "mass": "68",
+    "hair_color": "none",
+    "skin_color": "grey",
+    "eye_color": "black",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-18T11:26:18.541Z",
+    "edited": "2014-12-20T21:17:50.371Z",
+    "starships": [
+      5
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 31,
+  "fields": {
+    "external_id": 32,
+    "name": "Qui-Gon Jinn",
+    "height": "193",
+    "mass": "89",
+    "hair_color": "brown",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "92BBY",
+    "gender": "male",
+    "created": "2014-12-19T16:54:53.618Z",
+    "edited": "2014-12-20T21:17:50.375Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 32,
+  "fields": {
+    "external_id": 33,
+    "name": "Nute Gunray",
+    "height": "191",
+    "mass": "90",
+    "hair_color": "none",
+    "skin_color": "mottled green",
+    "eye_color": "red",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-19T17:05:57.357Z",
+    "edited": "2014-12-20T21:17:50.377Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 33,
+  "fields": {
+    "external_id": 34,
+    "name": "Finis Valorum",
+    "height": "170",
+    "mass": "unknown",
+    "hair_color": "blond",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "91BBY",
+    "gender": "male",
+    "created": "2014-12-19T17:21:45.915Z",
+    "edited": "2014-12-20T21:17:50.379Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 34,
+  "fields": {
+    "external_id": 35,
+    "name": "Padmé Amidala",
+    "height": "185",
+    "mass": "45",
+    "hair_color": "brown",
+    "skin_color": "light",
+    "eye_color": "brown",
+    "birth_year": "46BBY",
+    "gender": "female",
+    "created": "2014-12-19T17:28:26.926Z",
+    "edited": "2014-12-20T21:17:50.381Z",
+    "starships": [
+      19,
+      25,
+      31
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 35,
+  "fields": {
+    "external_id": 36,
+    "name": "Jar Jar Binks",
+    "height": "196",
+    "mass": "66",
+    "hair_color": "none",
+    "skin_color": "orange",
+    "eye_color": "orange",
+    "birth_year": "52BBY",
+    "gender": "male",
+    "created": "2014-12-19T17:29:32.489Z",
+    "edited": "2014-12-20T21:17:50.383Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 36,
+  "fields": {
+    "external_id": 37,
+    "name": "Roos Tarpals",
+    "height": "224",
+    "mass": "82",
+    "hair_color": "none",
+    "skin_color": "grey",
+    "eye_color": "orange",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-19T17:32:56.741Z",
+    "edited": "2014-12-20T21:17:50.385Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 37,
+  "fields": {
+    "external_id": 38,
+    "name": "Rugor Nass",
+    "height": "206",
+    "mass": "unknown",
+    "hair_color": "none",
+    "skin_color": "green",
+    "eye_color": "orange",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-19T17:33:38.909Z",
+    "edited": "2014-12-20T21:17:50.388Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 38,
+  "fields": {
+    "external_id": 39,
+    "name": "Ric Olié",
+    "height": "183",
+    "mass": "unknown",
+    "hair_color": "brown",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-19T17:45:01.522Z",
+    "edited": "2014-12-20T21:17:50.392Z",
+    "starships": [
+      20
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 39,
+  "fields": {
+    "external_id": 40,
+    "name": "Watto",
+    "height": "137",
+    "mass": "unknown",
+    "hair_color": "black",
+    "skin_color": "blue, grey",
+    "eye_color": "yellow",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-19T17:48:54.647Z",
+    "edited": "2014-12-20T21:17:50.395Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 40,
+  "fields": {
+    "external_id": 41,
+    "name": "Sebulba",
+    "height": "112",
+    "mass": "40",
+    "hair_color": "none",
+    "skin_color": "grey, red",
+    "eye_color": "orange",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-19T17:53:02.586Z",
+    "edited": "2014-12-20T21:17:50.397Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 41,
+  "fields": {
+    "external_id": 42,
+    "name": "Quarsh Panaka",
+    "height": "183",
+    "mass": "unknown",
+    "hair_color": "black",
+    "skin_color": "dark",
+    "eye_color": "brown",
+    "birth_year": "62BBY",
+    "gender": "male",
+    "created": "2014-12-19T17:55:43.348Z",
+    "edited": "2014-12-20T21:17:50.399Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 42,
+  "fields": {
+    "external_id": 43,
+    "name": "Shmi Skywalker",
+    "height": "163",
+    "mass": "unknown",
+    "hair_color": "black",
+    "skin_color": "fair",
+    "eye_color": "brown",
+    "birth_year": "72BBY",
+    "gender": "female",
+    "created": "2014-12-19T17:57:41.191Z",
+    "edited": "2014-12-20T21:17:50.401Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 43,
+  "fields": {
+    "external_id": 44,
+    "name": "Darth Maul",
+    "height": "175",
+    "mass": "80",
+    "hair_color": "none",
+    "skin_color": "red",
+    "eye_color": "yellow",
+    "birth_year": "54BBY",
+    "gender": "male",
+    "created": "2014-12-19T18:00:41.929Z",
+    "edited": "2014-12-20T21:17:50.403Z",
+    "starships": [
+      21
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 44,
+  "fields": {
+    "external_id": 45,
+    "name": "Bib Fortuna",
+    "height": "180",
+    "mass": "unknown",
+    "hair_color": "none",
+    "skin_color": "pale",
+    "eye_color": "pink",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T09:47:02.512Z",
+    "edited": "2014-12-20T21:17:50.407Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 45,
+  "fields": {
+    "external_id": 46,
+    "name": "Ayla Secura",
+    "height": "178",
+    "mass": "55",
+    "hair_color": "none",
+    "skin_color": "blue",
+    "eye_color": "hazel",
+    "birth_year": "48BBY",
+    "gender": "female",
+    "created": "2014-12-20T09:48:01.172Z",
+    "edited": "2014-12-20T21:17:50.409Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 46,
+  "fields": {
+    "external_id": 47,
+    "name": "Ratts Tyerel",
+    "height": "79",
+    "mass": "15",
+    "hair_color": "none",
+    "skin_color": "grey, blue",
+    "eye_color": "unknown",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T09:53:15.086Z",
+    "edited": "2014-12-20T21:17:50.410Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 47,
+  "fields": {
+    "external_id": 48,
+    "name": "Dud Bolt",
+    "height": "94",
+    "mass": "45",
+    "hair_color": "none",
+    "skin_color": "blue, grey",
+    "eye_color": "yellow",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T09:57:31.858Z",
+    "edited": "2014-12-20T21:17:50.414Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 48,
+  "fields": {
+    "external_id": 49,
+    "name": "Gasgano",
+    "height": "122",
+    "mass": "unknown",
+    "hair_color": "none",
+    "skin_color": "white, blue",
+    "eye_color": "black",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T10:02:12.223Z",
+    "edited": "2014-12-20T21:17:50.416Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 49,
+  "fields": {
+    "external_id": 50,
+    "name": "Ben Quadinaros",
+    "height": "163",
+    "mass": "65",
+    "hair_color": "none",
+    "skin_color": "grey, green, yellow",
+    "eye_color": "orange",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T10:08:33.777Z",
+    "edited": "2014-12-20T21:17:50.417Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 50,
+  "fields": {
+    "external_id": 51,
+    "name": "Mace Windu",
+    "height": "188",
+    "mass": "84",
+    "hair_color": "none",
+    "skin_color": "dark",
+    "eye_color": "brown",
+    "birth_year": "72BBY",
+    "gender": "male",
+    "created": "2014-12-20T10:12:30.846Z",
+    "edited": "2014-12-20T21:17:50.420Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 51,
+  "fields": {
+    "external_id": 52,
+    "name": "Ki-Adi-Mundi",
+    "height": "198",
+    "mass": "82",
+    "hair_color": "white",
+    "skin_color": "pale",
+    "eye_color": "yellow",
+    "birth_year": "92BBY",
+    "gender": "male",
+    "created": "2014-12-20T10:15:32.293Z",
+    "edited": "2014-12-20T21:17:50.422Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 52,
+  "fields": {
+    "external_id": 53,
+    "name": "Kit Fisto",
+    "height": "196",
+    "mass": "87",
+    "hair_color": "none",
+    "skin_color": "green",
+    "eye_color": "black",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T10:18:57.202Z",
+    "edited": "2014-12-20T21:17:50.424Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 53,
+  "fields": {
+    "external_id": 54,
+    "name": "Eeth Koth",
+    "height": "171",
+    "mass": "unknown",
+    "hair_color": "black",
+    "skin_color": "brown",
+    "eye_color": "brown",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T10:26:47.902Z",
+    "edited": "2014-12-20T21:17:50.427Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 54,
+  "fields": {
+    "external_id": 55,
+    "name": "Adi Gallia",
+    "height": "184",
+    "mass": "50",
+    "hair_color": "none",
+    "skin_color": "dark",
+    "eye_color": "blue",
+    "birth_year": "unknown",
+    "gender": "female",
+    "created": "2014-12-20T10:29:11.661Z",
+    "edited": "2014-12-20T21:17:50.432Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 55,
+  "fields": {
+    "external_id": 56,
+    "name": "Saesee Tiin",
+    "height": "188",
+    "mass": "unknown",
+    "hair_color": "none",
+    "skin_color": "pale",
+    "eye_color": "orange",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T10:32:11.669Z",
+    "edited": "2014-12-20T21:17:50.434Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 56,
+  "fields": {
+    "external_id": 57,
+    "name": "Yarael Poof",
+    "height": "264",
+    "mass": "unknown",
+    "hair_color": "none",
+    "skin_color": "white",
+    "eye_color": "yellow",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T10:34:48.725Z",
+    "edited": "2014-12-20T21:17:50.437Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 57,
+  "fields": {
+    "external_id": 58,
+    "name": "Plo Koon",
+    "height": "188",
+    "mass": "80",
+    "hair_color": "none",
+    "skin_color": "orange",
+    "eye_color": "black",
+    "birth_year": "22BBY",
+    "gender": "male",
+    "created": "2014-12-20T10:49:19.859Z",
+    "edited": "2014-12-20T21:17:50.439Z",
+    "starships": [
+      24
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 58,
+  "fields": {
+    "external_id": 59,
+    "name": "Mas Amedda",
+    "height": "196",
+    "mass": "unknown",
+    "hair_color": "none",
+    "skin_color": "blue",
+    "eye_color": "blue",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T10:53:26.457Z",
+    "edited": "2014-12-20T21:17:50.442Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 59,
+  "fields": {
+    "external_id": 60,
+    "name": "Gregar Typho",
+    "height": "185",
+    "mass": "85",
+    "hair_color": "black",
+    "skin_color": "dark",
+    "eye_color": "brown",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T11:10:10.381Z",
+    "edited": "2014-12-20T21:17:50.445Z",
+    "starships": [
+      19
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 60,
+  "fields": {
+    "external_id": 61,
+    "name": "Cordé",
+    "height": "157",
+    "mass": "unknown",
+    "hair_color": "brown",
+    "skin_color": "light",
+    "eye_color": "brown",
+    "birth_year": "unknown",
+    "gender": "female",
+    "created": "2014-12-20T11:11:39.630Z",
+    "edited": "2014-12-20T21:17:50.449Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 61,
+  "fields": {
+    "external_id": 62,
+    "name": "Cliegg Lars",
+    "height": "183",
+    "mass": "unknown",
+    "hair_color": "brown",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "82BBY",
+    "gender": "male",
+    "created": "2014-12-20T15:59:03.958Z",
+    "edited": "2014-12-20T21:17:50.451Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 62,
+  "fields": {
+    "external_id": 63,
+    "name": "Poggle the Lesser",
+    "height": "183",
+    "mass": "80",
+    "hair_color": "none",
+    "skin_color": "green",
+    "eye_color": "yellow",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T16:40:43.977Z",
+    "edited": "2014-12-20T21:17:50.453Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 63,
+  "fields": {
+    "external_id": 64,
+    "name": "Luminara Unduli",
+    "height": "170",
+    "mass": "56.2",
+    "hair_color": "black",
+    "skin_color": "yellow",
+    "eye_color": "blue",
+    "birth_year": "58BBY",
+    "gender": "female",
+    "created": "2014-12-20T16:45:53.668Z",
+    "edited": "2014-12-20T21:17:50.455Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 64,
+  "fields": {
+    "external_id": 65,
+    "name": "Barriss Offee",
+    "height": "166",
+    "mass": "50",
+    "hair_color": "black",
+    "skin_color": "yellow",
+    "eye_color": "blue",
+    "birth_year": "40BBY",
+    "gender": "female",
+    "created": "2014-12-20T16:46:40.440Z",
+    "edited": "2014-12-20T21:17:50.457Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 65,
+  "fields": {
+    "external_id": 66,
+    "name": "Dormé",
+    "height": "165",
+    "mass": "unknown",
+    "hair_color": "brown",
+    "skin_color": "light",
+    "eye_color": "brown",
+    "birth_year": "unknown",
+    "gender": "female",
+    "created": "2014-12-20T16:49:14.640Z",
+    "edited": "2014-12-20T21:17:50.460Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 66,
+  "fields": {
+    "external_id": 67,
+    "name": "Dooku",
+    "height": "193",
+    "mass": "80",
+    "hair_color": "white",
+    "skin_color": "fair",
+    "eye_color": "brown",
+    "birth_year": "102BBY",
+    "gender": "male",
+    "created": "2014-12-20T16:52:14.726Z",
+    "edited": "2014-12-20T21:17:50.462Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 67,
+  "fields": {
+    "external_id": 68,
+    "name": "Bail Prestor Organa",
+    "height": "191",
+    "mass": "unknown",
+    "hair_color": "black",
+    "skin_color": "tan",
+    "eye_color": "brown",
+    "birth_year": "67BBY",
+    "gender": "male",
+    "created": "2014-12-20T16:53:08.575Z",
+    "edited": "2014-12-20T21:17:50.463Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 68,
+  "fields": {
+    "external_id": 69,
+    "name": "Jango Fett",
+    "height": "183",
+    "mass": "79",
+    "hair_color": "black",
+    "skin_color": "tan",
+    "eye_color": "brown",
+    "birth_year": "66BBY",
+    "gender": "male",
+    "created": "2014-12-20T16:54:41.620Z",
+    "edited": "2014-12-20T21:17:50.465Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 69,
+  "fields": {
+    "external_id": 70,
+    "name": "Zam Wesell",
+    "height": "168",
+    "mass": "55",
+    "hair_color": "blonde",
+    "skin_color": "fair, green, yellow",
+    "eye_color": "yellow",
+    "birth_year": "unknown",
+    "gender": "female",
+    "created": "2014-12-20T16:57:44.471Z",
+    "edited": "2014-12-20T21:17:50.468Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 70,
+  "fields": {
+    "external_id": 71,
+    "name": "Dexter Jettster",
+    "height": "198",
+    "mass": "102",
+    "hair_color": "none",
+    "skin_color": "brown",
+    "eye_color": "yellow",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T17:28:27.248Z",
+    "edited": "2014-12-20T21:17:50.470Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 71,
+  "fields": {
+    "external_id": 72,
+    "name": "Lama Su",
+    "height": "229",
+    "mass": "88",
+    "hair_color": "none",
+    "skin_color": "grey",
+    "eye_color": "black",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T17:30:50.416Z",
+    "edited": "2014-12-20T21:17:50.473Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 72,
+  "fields": {
+    "external_id": 73,
+    "name": "Taun We",
+    "height": "213",
+    "mass": "unknown",
+    "hair_color": "none",
+    "skin_color": "grey",
+    "eye_color": "black",
+    "birth_year": "unknown",
+    "gender": "female",
+    "created": "2014-12-20T17:31:21.195Z",
+    "edited": "2014-12-20T21:17:50.474Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 73,
+  "fields": {
+    "external_id": 74,
+    "name": "Jocasta Nu",
+    "height": "167",
+    "mass": "unknown",
+    "hair_color": "white",
+    "skin_color": "fair",
+    "eye_color": "blue",
+    "birth_year": "unknown",
+    "gender": "female",
+    "created": "2014-12-20T17:32:51.996Z",
+    "edited": "2014-12-20T21:17:50.476Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 74,
+  "fields": {
+    "external_id": 75,
+    "name": "R4-P17",
+    "height": "96",
+    "mass": "unknown",
+    "hair_color": "none",
+    "skin_color": "silver, red",
+    "eye_color": "red, blue",
+    "birth_year": "unknown",
+    "gender": "female",
+    "created": "2014-12-20T17:43:36.409Z",
+    "edited": "2014-12-20T21:17:50.478Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 75,
+  "fields": {
+    "external_id": 76,
+    "name": "Wat Tambor",
+    "height": "193",
+    "mass": "48",
+    "hair_color": "none",
+    "skin_color": "green, grey",
+    "eye_color": "unknown",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T17:53:52.607Z",
+    "edited": "2014-12-20T21:17:50.481Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 76,
+  "fields": {
+    "external_id": 77,
+    "name": "San Hill",
+    "height": "191",
+    "mass": "unknown",
+    "hair_color": "none",
+    "skin_color": "grey",
+    "eye_color": "gold",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T17:58:17.049Z",
+    "edited": "2014-12-20T21:17:50.484Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 77,
+  "fields": {
+    "external_id": 78,
+    "name": "Shaak Ti",
+    "height": "178",
+    "mass": "57",
+    "hair_color": "none",
+    "skin_color": "red, blue, white",
+    "eye_color": "black",
+    "birth_year": "unknown",
+    "gender": "female",
+    "created": "2014-12-20T18:44:01.103Z",
+    "edited": "2014-12-20T21:17:50.486Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 78,
+  "fields": {
+    "external_id": 79,
+    "name": "Grievous",
+    "height": "216",
+    "mass": "159",
+    "hair_color": "none",
+    "skin_color": "brown, white",
+    "eye_color": "green, yellow",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T19:43:53.348Z",
+    "edited": "2014-12-20T21:17:50.488Z",
+    "starships": [
+      35
+    ]
+  }
+},
+{
+  "model": "api.character",
+  "pk": 79,
+  "fields": {
+    "external_id": 80,
+    "name": "Tarfful",
+    "height": "234",
+    "mass": "136",
+    "hair_color": "brown",
+    "skin_color": "brown",
+    "eye_color": "blue",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T19:46:34.209Z",
+    "edited": "2014-12-20T21:17:50.491Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 80,
+  "fields": {
+    "external_id": 81,
+    "name": "Raymus Antilles",
+    "height": "188",
+    "mass": "79",
+    "hair_color": "brown",
+    "skin_color": "light",
+    "eye_color": "brown",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T19:49:35.583Z",
+    "edited": "2014-12-20T21:17:50.493Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 81,
+  "fields": {
+    "external_id": 82,
+    "name": "Sly Moore",
+    "height": "178",
+    "mass": "48",
+    "hair_color": "none",
+    "skin_color": "pale",
+    "eye_color": "white",
+    "birth_year": "unknown",
+    "gender": "female",
+    "created": "2014-12-20T20:18:37.619Z",
+    "edited": "2014-12-20T21:17:50.496Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.character",
+  "pk": 82,
+  "fields": {
+    "external_id": 83,
+    "name": "Tion Medon",
+    "height": "206",
+    "mass": "80",
+    "hair_color": "none",
+    "skin_color": "grey",
+    "eye_color": "black",
+    "birth_year": "unknown",
+    "gender": "male",
+    "created": "2014-12-20T20:35:04.260Z",
+    "edited": "2014-12-20T21:17:50.498Z",
+    "starships": []
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 1,
+  "fields": {
+    "external_id": 2,
+    "name": "CR90 corvette",
+    "model": "CR90 corvette",
+    "manufacturer": "Corellian Engineering Corporation",
+    "cost_in_credits": "3500000",
+    "length": "150",
+    "max_atmosphering_speed": "950",
+    "crew": "30-165",
+    "passengers": "600",
+    "cargo_capacity": "3000000",
+    "consumables": "1 year",
+    "hyperdrive_rating": "2.0",
+    "mglt": "60",
+    "starship_class": "corvette",
+    "created": "2014-12-10T14:20:33.369Z",
+    "edited": "2014-12-20T21:23:49.867Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 2,
+  "fields": {
+    "external_id": 3,
+    "name": "Star Destroyer",
+    "model": "Imperial I-class Star Destroyer",
+    "manufacturer": "Kuat Drive Yards",
+    "cost_in_credits": "150000000",
+    "length": "1,600",
+    "max_atmosphering_speed": "975",
+    "crew": "47,060",
+    "passengers": "n/a",
+    "cargo_capacity": "36000000",
+    "consumables": "2 years",
+    "hyperdrive_rating": "2.0",
+    "mglt": "60",
+    "starship_class": "Star Destroyer",
+    "created": "2014-12-10T15:08:19.848Z",
+    "edited": "2014-12-20T21:23:49.870Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 3,
+  "fields": {
+    "external_id": 5,
+    "name": "Sentinel-class landing craft",
+    "model": "Sentinel-class landing craft",
+    "manufacturer": "Sienar Fleet Systems, Cyngus Spaceworks",
+    "cost_in_credits": "240000",
+    "length": "38",
+    "max_atmosphering_speed": "1000",
+    "crew": "5",
+    "passengers": "75",
+    "cargo_capacity": "180000",
+    "consumables": "1 month",
+    "hyperdrive_rating": "1.0",
+    "mglt": "70",
+    "starship_class": "landing craft",
+    "created": "2014-12-10T15:48:00.586Z",
+    "edited": "2014-12-20T21:23:49.873Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 4,
+  "fields": {
+    "external_id": 9,
+    "name": "Death Star",
+    "model": "DS-1 Orbital Battle Station",
+    "manufacturer": "Imperial Department of Military Research, Sienar Fleet Systems",
+    "cost_in_credits": "1000000000000",
+    "length": "120000",
+    "max_atmosphering_speed": "n/a",
+    "crew": "342,953",
+    "passengers": "843,342",
+    "cargo_capacity": "1000000000000",
+    "consumables": "3 years",
+    "hyperdrive_rating": "4.0",
+    "mglt": "10",
+    "starship_class": "Deep Space Mobile Battlestation",
+    "created": "2014-12-10T16:36:50.509Z",
+    "edited": "2014-12-20T21:26:24.783Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 5,
+  "fields": {
+    "external_id": 10,
+    "name": "Millennium Falcon",
+    "model": "YT-1300 light freighter",
+    "manufacturer": "Corellian Engineering Corporation",
+    "cost_in_credits": "100000",
+    "length": "34.37",
+    "max_atmosphering_speed": "1050",
+    "crew": "4",
+    "passengers": "6",
+    "cargo_capacity": "100000",
+    "consumables": "2 months",
+    "hyperdrive_rating": "0.5",
+    "mglt": "75",
+    "starship_class": "Light freighter",
+    "created": "2014-12-10T16:59:45.094Z",
+    "edited": "2014-12-20T21:23:49.880Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 6,
+  "fields": {
+    "external_id": 11,
+    "name": "Y-wing",
+    "model": "BTL Y-wing",
+    "manufacturer": "Koensayr Manufacturing",
+    "cost_in_credits": "134999",
+    "length": "14",
+    "max_atmosphering_speed": "1000km",
+    "crew": "2",
+    "passengers": "0",
+    "cargo_capacity": "110",
+    "consumables": "1 week",
+    "hyperdrive_rating": "1.0",
+    "mglt": "80",
+    "starship_class": "assault starfighter",
+    "created": "2014-12-12T11:00:39.817Z",
+    "edited": "2014-12-20T21:23:49.883Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 7,
+  "fields": {
+    "external_id": 12,
+    "name": "X-wing",
+    "model": "T-65 X-wing",
+    "manufacturer": "Incom Corporation",
+    "cost_in_credits": "149999",
+    "length": "12.5",
+    "max_atmosphering_speed": "1050",
+    "crew": "1",
+    "passengers": "0",
+    "cargo_capacity": "110",
+    "consumables": "1 week",
+    "hyperdrive_rating": "1.0",
+    "mglt": "100",
+    "starship_class": "Starfighter",
+    "created": "2014-12-12T11:19:05.340Z",
+    "edited": "2014-12-20T21:23:49.886Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 8,
+  "fields": {
+    "external_id": 13,
+    "name": "TIE Advanced x1",
+    "model": "Twin Ion Engine Advanced x1",
+    "manufacturer": "Sienar Fleet Systems",
+    "cost_in_credits": "unknown",
+    "length": "9.2",
+    "max_atmosphering_speed": "1200",
+    "crew": "1",
+    "passengers": "0",
+    "cargo_capacity": "150",
+    "consumables": "5 days",
+    "hyperdrive_rating": "1.0",
+    "mglt": "105",
+    "starship_class": "Starfighter",
+    "created": "2014-12-12T11:21:32.991Z",
+    "edited": "2014-12-20T21:23:49.889Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 9,
+  "fields": {
+    "external_id": 15,
+    "name": "Executor",
+    "model": "Executor-class star dreadnought",
+    "manufacturer": "Kuat Drive Yards, Fondor Shipyards",
+    "cost_in_credits": "1143350000",
+    "length": "19000",
+    "max_atmosphering_speed": "n/a",
+    "crew": "279,144",
+    "passengers": "38000",
+    "cargo_capacity": "250000000",
+    "consumables": "6 years",
+    "hyperdrive_rating": "2.0",
+    "mglt": "40",
+    "starship_class": "Star dreadnought",
+    "created": "2014-12-15T12:31:42.547Z",
+    "edited": "2014-12-20T21:23:49.893Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 10,
+  "fields": {
+    "external_id": 17,
+    "name": "Rebel transport",
+    "model": "GR-75 medium transport",
+    "manufacturer": "Gallofree Yards, Inc.",
+    "cost_in_credits": "unknown",
+    "length": "90",
+    "max_atmosphering_speed": "650",
+    "crew": "6",
+    "passengers": "90",
+    "cargo_capacity": "19000000",
+    "consumables": "6 months",
+    "hyperdrive_rating": "4.0",
+    "mglt": "20",
+    "starship_class": "Medium transport",
+    "created": "2014-12-15T12:34:52.264Z",
+    "edited": "2014-12-20T21:23:49.895Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 11,
+  "fields": {
+    "external_id": 21,
+    "name": "Slave 1",
+    "model": "Firespray-31-class patrol and attack",
+    "manufacturer": "Kuat Systems Engineering",
+    "cost_in_credits": "unknown",
+    "length": "21.5",
+    "max_atmosphering_speed": "1000",
+    "crew": "1",
+    "passengers": "6",
+    "cargo_capacity": "70000",
+    "consumables": "1 month",
+    "hyperdrive_rating": "3.0",
+    "mglt": "70",
+    "starship_class": "Patrol craft",
+    "created": "2014-12-15T13:00:56.332Z",
+    "edited": "2014-12-20T21:23:49.897Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 12,
+  "fields": {
+    "external_id": 22,
+    "name": "Imperial shuttle",
+    "model": "Lambda-class T-4a shuttle",
+    "manufacturer": "Sienar Fleet Systems",
+    "cost_in_credits": "240000",
+    "length": "20",
+    "max_atmosphering_speed": "850",
+    "crew": "6",
+    "passengers": "20",
+    "cargo_capacity": "80000",
+    "consumables": "2 months",
+    "hyperdrive_rating": "1.0",
+    "mglt": "50",
+    "starship_class": "Armed government transport",
+    "created": "2014-12-15T13:04:47.235Z",
+    "edited": "2014-12-20T21:23:49.900Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 13,
+  "fields": {
+    "external_id": 23,
+    "name": "EF76 Nebulon-B escort frigate",
+    "model": "EF76 Nebulon-B escort frigate",
+    "manufacturer": "Kuat Drive Yards",
+    "cost_in_credits": "8500000",
+    "length": "300",
+    "max_atmosphering_speed": "800",
+    "crew": "854",
+    "passengers": "75",
+    "cargo_capacity": "6000000",
+    "consumables": "2 years",
+    "hyperdrive_rating": "2.0",
+    "mglt": "40",
+    "starship_class": "Escort ship",
+    "created": "2014-12-15T13:06:30.813Z",
+    "edited": "2014-12-20T21:23:49.902Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 14,
+  "fields": {
+    "external_id": 27,
+    "name": "Calamari Cruiser",
+    "model": "MC80 Liberty type Star Cruiser",
+    "manufacturer": "Mon Calamari shipyards",
+    "cost_in_credits": "104000000",
+    "length": "1200",
+    "max_atmosphering_speed": "n/a",
+    "crew": "5400",
+    "passengers": "1200",
+    "cargo_capacity": "unknown",
+    "consumables": "2 years",
+    "hyperdrive_rating": "1.0",
+    "mglt": "60",
+    "starship_class": "Star Cruiser",
+    "created": "2014-12-18T10:54:57.804Z",
+    "edited": "2014-12-20T21:23:49.904Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 15,
+  "fields": {
+    "external_id": 28,
+    "name": "A-wing",
+    "model": "RZ-1 A-wing Interceptor",
+    "manufacturer": "Alliance Underground Engineering, Incom Corporation",
+    "cost_in_credits": "175000",
+    "length": "9.6",
+    "max_atmosphering_speed": "1300",
+    "crew": "1",
+    "passengers": "0",
+    "cargo_capacity": "40",
+    "consumables": "1 week",
+    "hyperdrive_rating": "1.0",
+    "mglt": "120",
+    "starship_class": "Starfighter",
+    "created": "2014-12-18T11:16:34.542Z",
+    "edited": "2014-12-20T21:23:49.907Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 16,
+  "fields": {
+    "external_id": 29,
+    "name": "B-wing",
+    "model": "A/SF-01 B-wing starfighter",
+    "manufacturer": "Slayn & Korpil",
+    "cost_in_credits": "220000",
+    "length": "16.9",
+    "max_atmosphering_speed": "950",
+    "crew": "1",
+    "passengers": "0",
+    "cargo_capacity": "45",
+    "consumables": "1 week",
+    "hyperdrive_rating": "2.0",
+    "mglt": "91",
+    "starship_class": "Assault Starfighter",
+    "created": "2014-12-18T11:18:04.763Z",
+    "edited": "2014-12-20T21:23:49.909Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 17,
+  "fields": {
+    "external_id": 31,
+    "name": "Republic Cruiser",
+    "model": "Consular-class cruiser",
+    "manufacturer": "Corellian Engineering Corporation",
+    "cost_in_credits": "unknown",
+    "length": "115",
+    "max_atmosphering_speed": "900",
+    "crew": "9",
+    "passengers": "16",
+    "cargo_capacity": "unknown",
+    "consumables": "unknown",
+    "hyperdrive_rating": "2.0",
+    "mglt": "unknown",
+    "starship_class": "Space cruiser",
+    "created": "2014-12-19T17:01:31.488Z",
+    "edited": "2014-12-20T21:23:49.912Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 18,
+  "fields": {
+    "external_id": 32,
+    "name": "Droid control ship",
+    "model": "Lucrehulk-class Droid Control Ship",
+    "manufacturer": "Hoersch-Kessel Drive, Inc.",
+    "cost_in_credits": "unknown",
+    "length": "3170",
+    "max_atmosphering_speed": "n/a",
+    "crew": "175",
+    "passengers": "139000",
+    "cargo_capacity": "4000000000",
+    "consumables": "500 days",
+    "hyperdrive_rating": "2.0",
+    "mglt": "unknown",
+    "starship_class": "Droid control ship",
+    "created": "2014-12-19T17:04:06.323Z",
+    "edited": "2014-12-20T21:23:49.915Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 19,
+  "fields": {
+    "external_id": 39,
+    "name": "Naboo fighter",
+    "model": "N-1 starfighter",
+    "manufacturer": "Theed Palace Space Vessel Engineering Corps",
+    "cost_in_credits": "200000",
+    "length": "11",
+    "max_atmosphering_speed": "1100",
+    "crew": "1",
+    "passengers": "0",
+    "cargo_capacity": "65",
+    "consumables": "7 days",
+    "hyperdrive_rating": "1.0",
+    "mglt": "unknown",
+    "starship_class": "Starfighter",
+    "created": "2014-12-19T17:39:17.582Z",
+    "edited": "2014-12-20T21:23:49.917Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 20,
+  "fields": {
+    "external_id": 40,
+    "name": "Naboo Royal Starship",
+    "model": "J-type 327 Nubian royal starship",
+    "manufacturer": "Theed Palace Space Vessel Engineering Corps, Nubia Star Drives",
+    "cost_in_credits": "unknown",
+    "length": "76",
+    "max_atmosphering_speed": "920",
+    "crew": "8",
+    "passengers": "unknown",
+    "cargo_capacity": "unknown",
+    "consumables": "unknown",
+    "hyperdrive_rating": "1.8",
+    "mglt": "unknown",
+    "starship_class": "yacht",
+    "created": "2014-12-19T17:45:03.506Z",
+    "edited": "2014-12-20T21:23:49.919Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 21,
+  "fields": {
+    "external_id": 41,
+    "name": "Scimitar",
+    "model": "Star Courier",
+    "manufacturer": "Republic Sienar Systems",
+    "cost_in_credits": "55000000",
+    "length": "26.5",
+    "max_atmosphering_speed": "1180",
+    "crew": "1",
+    "passengers": "6",
+    "cargo_capacity": "2500000",
+    "consumables": "30 days",
+    "hyperdrive_rating": "1.5",
+    "mglt": "unknown",
+    "starship_class": "Space Transport",
+    "created": "2014-12-20T09:39:56.116Z",
+    "edited": "2014-12-20T21:23:49.922Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 22,
+  "fields": {
+    "external_id": 43,
+    "name": "J-type diplomatic barge",
+    "model": "J-type diplomatic barge",
+    "manufacturer": "Theed Palace Space Vessel Engineering Corps, Nubia Star Drives",
+    "cost_in_credits": "2000000",
+    "length": "39",
+    "max_atmosphering_speed": "2000",
+    "crew": "5",
+    "passengers": "10",
+    "cargo_capacity": "unknown",
+    "consumables": "1 year",
+    "hyperdrive_rating": "0.7",
+    "mglt": "unknown",
+    "starship_class": "Diplomatic barge",
+    "created": "2014-12-20T11:05:51.237Z",
+    "edited": "2014-12-20T21:23:49.925Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 23,
+  "fields": {
+    "external_id": 47,
+    "name": "AA-9 Coruscant freighter",
+    "model": "Botajef AA-9 Freighter-Liner",
+    "manufacturer": "Botajef Shipyards",
+    "cost_in_credits": "unknown",
+    "length": "390",
+    "max_atmosphering_speed": "unknown",
+    "crew": "unknown",
+    "passengers": "30000",
+    "cargo_capacity": "unknown",
+    "consumables": "unknown",
+    "hyperdrive_rating": "unknown",
+    "mglt": "unknown",
+    "starship_class": "freighter",
+    "created": "2014-12-20T17:24:23.509Z",
+    "edited": "2014-12-20T21:23:49.928Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 24,
+  "fields": {
+    "external_id": 48,
+    "name": "Jedi starfighter",
+    "model": "Delta-7 Aethersprite-class interceptor",
+    "manufacturer": "Kuat Systems Engineering",
+    "cost_in_credits": "180000",
+    "length": "8",
+    "max_atmosphering_speed": "1150",
+    "crew": "1",
+    "passengers": "0",
+    "cargo_capacity": "60",
+    "consumables": "7 days",
+    "hyperdrive_rating": "1.0",
+    "mglt": "unknown",
+    "starship_class": "Starfighter",
+    "created": "2014-12-20T17:35:23.906Z",
+    "edited": "2014-12-20T21:23:49.930Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 25,
+  "fields": {
+    "external_id": 49,
+    "name": "H-type Nubian yacht",
+    "model": "H-type Nubian yacht",
+    "manufacturer": "Theed Palace Space Vessel Engineering Corps",
+    "cost_in_credits": "unknown",
+    "length": "47.9",
+    "max_atmosphering_speed": "8000",
+    "crew": "4",
+    "passengers": "unknown",
+    "cargo_capacity": "unknown",
+    "consumables": "unknown",
+    "hyperdrive_rating": "0.9",
+    "mglt": "unknown",
+    "starship_class": "yacht",
+    "created": "2014-12-20T17:46:46.847Z",
+    "edited": "2014-12-20T21:23:49.932Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 26,
+  "fields": {
+    "external_id": 52,
+    "name": "Republic Assault ship",
+    "model": "Acclamator I-class assault ship",
+    "manufacturer": "Rothana Heavy Engineering",
+    "cost_in_credits": "unknown",
+    "length": "752",
+    "max_atmosphering_speed": "unknown",
+    "crew": "700",
+    "passengers": "16000",
+    "cargo_capacity": "11250000",
+    "consumables": "2 years",
+    "hyperdrive_rating": "0.6",
+    "mglt": "unknown",
+    "starship_class": "assault ship",
+    "created": "2014-12-20T18:08:42.926Z",
+    "edited": "2014-12-20T21:23:49.935Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 27,
+  "fields": {
+    "external_id": 58,
+    "name": "Solar Sailer",
+    "model": "Punworcca 116-class interstellar sloop",
+    "manufacturer": "Huppla Pasa Tisc Shipwrights Collective",
+    "cost_in_credits": "35700",
+    "length": "15.2",
+    "max_atmosphering_speed": "1600",
+    "crew": "3",
+    "passengers": "11",
+    "cargo_capacity": "240",
+    "consumables": "7 days",
+    "hyperdrive_rating": "1.5",
+    "mglt": "unknown",
+    "starship_class": "yacht",
+    "created": "2014-12-20T18:37:56.969Z",
+    "edited": "2014-12-20T21:23:49.937Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 28,
+  "fields": {
+    "external_id": 59,
+    "name": "Trade Federation cruiser",
+    "model": "Providence-class carrier/destroyer",
+    "manufacturer": "Rendili StarDrive, Free Dac Volunteers Engineering corps.",
+    "cost_in_credits": "125000000",
+    "length": "1088",
+    "max_atmosphering_speed": "1050",
+    "crew": "600",
+    "passengers": "48247",
+    "cargo_capacity": "50000000",
+    "consumables": "4 years",
+    "hyperdrive_rating": "1.5",
+    "mglt": "unknown",
+    "starship_class": "capital ship",
+    "created": "2014-12-20T19:40:21.902Z",
+    "edited": "2014-12-20T21:23:49.941Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 29,
+  "fields": {
+    "external_id": 61,
+    "name": "Theta-class T-2c shuttle",
+    "model": "Theta-class T-2c shuttle",
+    "manufacturer": "Cygnus Spaceworks",
+    "cost_in_credits": "1000000",
+    "length": "18.5",
+    "max_atmosphering_speed": "2000",
+    "crew": "5",
+    "passengers": "16",
+    "cargo_capacity": "50000",
+    "consumables": "56 days",
+    "hyperdrive_rating": "1.0",
+    "mglt": "unknown",
+    "starship_class": "transport",
+    "created": "2014-12-20T19:48:40.409Z",
+    "edited": "2014-12-20T21:23:49.944Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 30,
+  "fields": {
+    "external_id": 63,
+    "name": "Republic attack cruiser",
+    "model": "Senator-class Star Destroyer",
+    "manufacturer": "Kuat Drive Yards, Allanteen Six shipyards",
+    "cost_in_credits": "59000000",
+    "length": "1137",
+    "max_atmosphering_speed": "975",
+    "crew": "7400",
+    "passengers": "2000",
+    "cargo_capacity": "20000000",
+    "consumables": "2 years",
+    "hyperdrive_rating": "1.0",
+    "mglt": "unknown",
+    "starship_class": "star destroyer",
+    "created": "2014-12-20T19:52:56.232Z",
+    "edited": "2014-12-20T21:23:49.946Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 31,
+  "fields": {
+    "external_id": 64,
+    "name": "Naboo star skiff",
+    "model": "J-type star skiff",
+    "manufacturer": "Theed Palace Space Vessel Engineering Corps/Nubia Star Drives, Incorporated",
+    "cost_in_credits": "unknown",
+    "length": "29.2",
+    "max_atmosphering_speed": "1050",
+    "crew": "3",
+    "passengers": "3",
+    "cargo_capacity": "unknown",
+    "consumables": "unknown",
+    "hyperdrive_rating": "0.5",
+    "mglt": "unknown",
+    "starship_class": "yacht",
+    "created": "2014-12-20T19:55:15.396Z",
+    "edited": "2014-12-20T21:23:49.948Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 32,
+  "fields": {
+    "external_id": 65,
+    "name": "Jedi Interceptor",
+    "model": "Eta-2 Actis-class light interceptor",
+    "manufacturer": "Kuat Systems Engineering",
+    "cost_in_credits": "320000",
+    "length": "5.47",
+    "max_atmosphering_speed": "1500",
+    "crew": "1",
+    "passengers": "0",
+    "cargo_capacity": "60",
+    "consumables": "2 days",
+    "hyperdrive_rating": "1.0",
+    "mglt": "unknown",
+    "starship_class": "starfighter",
+    "created": "2014-12-20T19:56:57.468Z",
+    "edited": "2014-12-20T21:23:49.951Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 33,
+  "fields": {
+    "external_id": 66,
+    "name": "arc-170",
+    "model": "Aggressive Reconnaissance-170 starfighte",
+    "manufacturer": "Incom Corporation, Subpro Corporation",
+    "cost_in_credits": "155000",
+    "length": "14.5",
+    "max_atmosphering_speed": "1000",
+    "crew": "3",
+    "passengers": "0",
+    "cargo_capacity": "110",
+    "consumables": "5 days",
+    "hyperdrive_rating": "1.0",
+    "mglt": "100",
+    "starship_class": "starfighter",
+    "created": "2014-12-20T20:03:48.603Z",
+    "edited": "2014-12-20T21:23:49.953Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 34,
+  "fields": {
+    "external_id": 68,
+    "name": "Banking clan frigte",
+    "model": "Munificent-class star frigate",
+    "manufacturer": "Hoersch-Kessel Drive, Inc, Gwori Revolutionary Industries",
+    "cost_in_credits": "57000000",
+    "length": "825",
+    "max_atmosphering_speed": "unknown",
+    "crew": "200",
+    "passengers": "unknown",
+    "cargo_capacity": "40000000",
+    "consumables": "2 years",
+    "hyperdrive_rating": "1.0",
+    "mglt": "unknown",
+    "starship_class": "cruiser",
+    "created": "2014-12-20T20:07:11.538Z",
+    "edited": "2014-12-20T21:23:49.956Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 35,
+  "fields": {
+    "external_id": 74,
+    "name": "Belbullab-22 starfighter",
+    "model": "Belbullab-22 starfighter",
+    "manufacturer": "Feethan Ottraw Scalable Assemblies",
+    "cost_in_credits": "168000",
+    "length": "6.71",
+    "max_atmosphering_speed": "1100",
+    "crew": "1",
+    "passengers": "0",
+    "cargo_capacity": "140",
+    "consumables": "7 days",
+    "hyperdrive_rating": "6",
+    "mglt": "unknown",
+    "starship_class": "starfighter",
+    "created": "2014-12-20T20:38:05.031Z",
+    "edited": "2014-12-20T21:23:49.959Z"
+  }
+},
+{
+  "model": "api.starship",
+  "pk": 36,
+  "fields": {
+    "external_id": 75,
+    "name": "V-wing",
+    "model": "Alpha-3 Nimbus-class V-wing starfighter",
+    "manufacturer": "Kuat Systems Engineering",
+    "cost_in_credits": "102500",
+    "length": "7.9",
+    "max_atmosphering_speed": "1050",
+    "crew": "1",
+    "passengers": "0",
+    "cargo_capacity": "60",
+    "consumables": "15 hours",
+    "hyperdrive_rating": "1.0",
+    "mglt": "unknown",
+    "starship_class": "starfighter",
+    "created": "2014-12-20T20:43:04.349Z",
+    "edited": "2014-12-20T21:23:49.961Z"
+  }
+}
+]

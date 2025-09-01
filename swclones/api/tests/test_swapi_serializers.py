@@ -1,0 +1,67 @@
+from api.serializers.swapi import SwapiCharacterSerializer, SwapiFilmSerializer, SwapiStarshipSerializer
+
+
+# check SwapiCharacterSerializer
+def test_swapi_character_deserializer(swapi_characters_json):
+    character_serializer = SwapiCharacterSerializer(data=swapi_characters_json[0])
+    assert character_serializer.is_valid()
+    character_dict = character_serializer.data
+    assert character_dict == {
+        'name': 'Luke Skywalker',
+        'birth_year': '19BBY',
+        'created': '2014-12-09T13:50:51.644000Z',
+        'edited': '2014-12-20T21:17:56.891000Z',
+        'eye_color': 'blue',
+        'films': ['1', '2', '3', '6'],
+        'gender': 'male',
+        'hair_color': 'blond',
+        'height': '172',
+        'mass': '77',
+        'skin_color': 'fair',
+        'starships': ['12', '22'],
+        'url': '1'
+    }
+
+
+def test_swapi_film_deserializer(swapi_films_json):
+    film_serializer = SwapiFilmSerializer(data=swapi_films_json[0])
+    assert film_serializer.is_valid()
+    character_dict = film_serializer.data
+    assert character_dict == {
+        'created': '2014-12-10T14:23:31.880000Z',
+        'edited': '2014-12-20T19:49:45.256000Z',
+        'url': '1',
+        'title': 'A New Hope', 'episode_id': 4,
+        'opening_crawl': "It is a period of civil war.\r\nRebel spaceships, striking\r\nfrom a hidden base, have won\r\ntheir first victory against\r\nthe evil Galactic Empire.\r\n\r\nDuring the battle, Rebel\r\nspies managed to steal secret\r\nplans to the Empire's\r\nultimate weapon, the DEATH\r\nSTAR, an armored space\r\nstation with enough power\r\nto destroy an entire planet.\r\n\r\nPursued by the Empire's\r\nsinister agents, Princess\r\nLeia races home aboard her\r\nstarship, custodian of the\r\nstolen plans that can save her\r\npeople and restore\r\nfreedom to the galaxy....",
+        'director': 'George Lucas',
+        'producer': 'Gary Kurtz, Rick McCallum',
+        'release_date': '1977-05-25',
+        'characters': ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '12', '13', '14', '15', '16', '18', '19', '81'],
+        'starships': ['2', '3', '5', '9', '10', '11', '12', '13']
+    }
+
+
+def test_swapi_starship_deserializer(swapi_starships_json):
+    starship_serializer = SwapiStarshipSerializer(data=swapi_starships_json[0])
+    assert starship_serializer.is_valid()
+    character_dict = starship_serializer.data
+    assert character_dict == {
+        'MGLT': '60',
+        'cargo_capacity': '3000000',
+        'consumables': '1 year',
+        'cost_in_credits': '3500000',
+        'created': '2014-12-10T14:20:33.369000Z',
+        'crew': '30-165',
+        'edited': '2014-12-20T21:23:49.867000Z',
+        'films': ['1', '3', '6'],
+        'hyperdrive_rating': '2.0',
+        'length': '150',
+        'manufacturer': 'Corellian Engineering Corporation',
+        'max_atmosphering_speed': '950',
+        'model': 'CR90 corvette',
+        'name': 'CR90 corvette',
+        'passengers': '600',
+        'pilots': [],
+        'starship_class': 'corvette',
+        'url': '2'
+    }

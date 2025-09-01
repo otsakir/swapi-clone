@@ -21,12 +21,13 @@ class SwapiImporter:
         response = requests.get(url)
         response.raise_for_status() # TODO
         data = response.json()
+        return self.deserialize_films(data)
 
+    def deserialize_films(self, data):
         validated_films_data = []
         for film_data in data:
             film_serializer = SwapiFilmSerializer(data=film_data)
             film_serializer.is_valid(raise_exception=False)
-
             validated_films_data.append(film_serializer.validated_data)
 
         return validated_films_data
@@ -50,12 +51,13 @@ class SwapiImporter:
         response = requests.get(url)
         response.raise_for_status() # TODO
         data = response.json()
+        return self.deserialize_characters(data)
 
+    def deserialize_characters(self, data):
         validated_characters_data = []
         for character_data in data:
             character_serializer = SwapiCharacterSerializer(data=character_data)
             character_serializer.is_valid(raise_exception=False)
-
             validated_characters_data.append(character_serializer.validated_data)
 
         return validated_characters_data
@@ -79,12 +81,13 @@ class SwapiImporter:
         response = requests.get(url)
         response.raise_for_status() # TODO
         data = response.json()
+        return self.deserialize_starships(data)
 
+    def deserialize_starships(self, data):
         validated_starships_data = []
         for starship_data in data:
             starship_serializer = SwapiStarshipSerializer(data=starship_data)
             starship_serializer.is_valid(raise_exception=True)
-
             validated_starships_data.append(starship_serializer.validated_data)
 
         return validated_starships_data
