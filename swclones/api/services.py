@@ -7,6 +7,11 @@ class SwapiImporter:
 
     base_url = 'https://swapi.info/api'
 
+    def cleardb(self):
+        Starship.objects.all().delete()
+        Character.objects.all().delete()
+        Film.objects.all().delete()
+
     def fetch_films(self):
         """Fetch films information from SWAPI and perform initial processing
         Returns:
@@ -94,3 +99,23 @@ class SwapiImporter:
             starship = Starship(**data_copy)
             starship.save()
 
+    def relate_films_with_characters(self, validated_films_data):
+        for validated_film in validated_films_data:
+            external_film_id = validated_film['external_id']
+            film = Film.objects.get(external_id=external_film_id)
+            film_characters = Character.objects.filter(external_id__in=validated_film['characters'])
+            film.characters.add(*film_characters)
+
+    def relate_films_with_starships(self, validated_films_data):
+        for validated_film in validated_films_data:
+            external_film_id = validated_film['external_id']
+            film = Film.objects.get(external_id=external_film_id)
+            film_starships = Starship.objects.filter(external_id__in=validated_film['starships'])
+            film.starships.add(*film_starships)
+
+    def relate_characters_with_starships(self, validated_characters_data):
+        for validated_character in validated_characters_data:
+            external_character_id = validated_character['external_id']
+            character = Character.objects.get(external_id=external_character_id)
+            character_starships = Starship.objects.filter(external_id__in=validated_character['starships'])
+            character.starships.add(*character_starships)

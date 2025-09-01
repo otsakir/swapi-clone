@@ -11,35 +11,29 @@ def clone_data(request):
 
     importer = SwapiImporter()
 
+    # delete everything
+    importer.cleardb()
+
+    # import films standalone
     validated_films_data = importer.fetch_films()
     importer.import_films(validated_films_data)
 
+    # import characters standalone
     validated_characters_data = importer.fetch_characters()
     importer.import_characters(validated_characters_data)
 
+    # import starships standalone
     validated_starships_data = importer.fetch_starships()
     importer.import_starships(validated_starships_data)
 
     # relate films with characters
-    for validated_film in validated_films_data:
-        external_film_id = validated_film['external_id']
-        film = Film.objects.get(external_id=external_film_id)
-        film_characters = Character.objects.filter(external_id__in=validated_film['characters'])
-        film.characters.add(*film_characters)
+    importer.relate_films_with_characters(validated_films_data)
 
     # another pass (for clarity) to relate films with starships
-    for validated_film in validated_films_data:
-        external_film_id = validated_film['external_id']
-        film = Film.objects.get(external_id=external_film_id)
-        film_starships = Starship.objects.filter(external_id__in=validated_film['starships'])
-        film.starships.add(*film_starships)
+    importer.relate_films_with_starships(validated_films_data)
 
     # relate characters with starships
-    for validated_character in validated_characters_data:
-        external_character_id = validated_character['external_id']
-        character = Character.objects.get(external_id=external_character_id)
-        character_starships = Starship.objects.filter(external_id__in=validated_character['starships'])
-        character.starships.add(*character_starships)
+    importer.relate_characters_with_starships(validated_characters_data)
 
     return HttpResponse()
 
