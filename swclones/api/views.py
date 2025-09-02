@@ -1,4 +1,5 @@
 from django.contrib.contenttypes.models import ContentType
+from django.http import Http404
 from rest_framework.viewsets import ModelViewSet, GenericViewSet
 from rest_framework.mixins import ListModelMixin, RetrieveModelMixin, CreateModelMixin, DestroyModelMixin
 from rest_framework.views import APIView
@@ -90,8 +91,12 @@ class VoteViewSet(ListModelMixin, RetrieveModelMixin, CreateModelMixin, DestroyM
         match = self.BASENAME_TO_GENERIC_MODEL.match(self.basename)
         model_name = match.group(1)
         content_type = ContentType.objects.get_by_natural_key('api', model_name)
-        parent_votes = content_type.model_class().objects.get(pk=self.kwargs['parent_pk']).votes.all()
-        return parent_votes
+        try:
+            parent_votes = content_type.model_class().objects.get(pk=self.kwargs['parent_pk']).votes.all()
+            return parent_votes
+
+        except (Starship.DoesNotExist, Film.DoesNotExist, Character.DoesNotExist) as e:
+            raise Http404("Parent object not found")
 
     def create(self, request, *args, **kwargs):
         match = self.BASENAME_TO_GENERIC_MODEL.match(self.basename)
@@ -108,4 +113,4 @@ class VoteViewSet(ListModelMixin, RetrieveModelMixin, CreateModelMixin, DestroyM
             return Response(vote_serializer.validated_data, status.HTTP_201_CREATED)
 
         except (Starship.DoesNotExist, Film.DoesNotExist, Character.DoesNotExist) as e:
-            return Response({'detail': e.__str__()}, status.HTTP_201_CREATED)
+            raise Http404("Parent object not found")
