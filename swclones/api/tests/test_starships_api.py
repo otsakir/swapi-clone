@@ -31,3 +31,13 @@ def test_starships_search(load_all_entities):
     assert response.data['count'] == 1
     assert response.data['results'][0]['name'] == 'CR90 corvette'
 
+
+def test_starships_votes(load_all_entities):
+    client = APIClient()
+    response = client.post('/api/starships/1/votes/', {'rating': 3}, format='json')
+    assert response.status_code == 201
+    response = client.get('/api/starships/1/votes/')
+    assert response.data['count'] == 1
+    vote_id = response.data['results'][0]['id']
+    response = client.delete(f'/api/starships/1/votes/{vote_id}/')
+    assert response.status_code == 204

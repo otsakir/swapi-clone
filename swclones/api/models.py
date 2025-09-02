@@ -1,4 +1,19 @@
+from django.contrib.contenttypes.fields import GenericRelation, GenericForeignKey
+from django.contrib.contenttypes.models import ContentType
 from django.db import models
+from django.core.validators import MinValueValidator, MaxValueValidator
+
+
+class Vote(models.Model):
+    rating = models.IntegerField(validators=[MinValueValidator(1), MaxValueValidator(5)])
+    content_type = models.ForeignKey(ContentType, on_delete=models.CASCADE)
+    object_id = models.PositiveBigIntegerField()
+    content_object = GenericForeignKey("content_type", "object_id")
+
+    class Meta:
+        indexes = [
+            models.Index(fields=["content_type", "object_id"]),
+        ]
 
 
 class Film(models.Model):
@@ -15,6 +30,8 @@ class Film(models.Model):
 
     characters = models.ManyToManyField('Character', related_name='films')
     starships = models.ManyToManyField('Starship', related_name='films')
+
+    votes = GenericRelation(Vote)
 
 
 class Character(models.Model):
@@ -33,6 +50,8 @@ class Character(models.Model):
 
     # films - MxN relation
     starships = models.ManyToManyField('Starship', related_name='pilots', blank=True)
+
+    votes = GenericRelation(Vote)
 
 
 class Starship(models.Model):
@@ -53,3 +72,7 @@ class Starship(models.Model):
 
     created = models.DateTimeField()
     edited = models.DateTimeField()
+
+    votes = GenericRelation(Vote)
+
+

@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from api.models import Character, Film, Starship
+from api.models import Character, Film, Starship, Vote
 
 
 class SwapiLinkField(serializers.ReadOnlyField):
@@ -46,3 +46,10 @@ class StarshipSerializer(serializers.HyperlinkedModelSerializer):
         fields = ['id', 'external_url', 'name', 'model', 'manufacturer', 'cost_in_credits', 'length', 'max_atmosphering_speed', 'crew',
                   'passengers', 'cargo_capacity', 'consumables', 'hyperdrive_rating', 'mglt', 'starship_class',
                   'created', 'edited', 'pilots', 'films']
+
+class VoteSerializer(serializers.ModelSerializer):
+
+    class Meta:
+        model = Vote
+        fields = ['id', 'rating']
+

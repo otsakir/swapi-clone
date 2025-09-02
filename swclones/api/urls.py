@@ -1,5 +1,5 @@
 from django.urls import path
-from .views import ImportSwapiView, CharacterViewSet, FilmViewSet, StarshipViewSet
+from .views import ImportSwapiView, CharacterViewSet, FilmViewSet, StarshipViewSet, VoteViewSet
 from rest_framework.routers import SimpleRouter, Route
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
@@ -28,9 +28,15 @@ router.register('characters', CharacterViewSet)
 router.register('films', FilmViewSet)
 router.register('starships', StarshipViewSet)
 
+voteRouter = SimpleRouter()
+voteRouter.register('characters/(?P<parent_pk>[^/.]+)/votes', VoteViewSet, basename='vote-character')
+voteRouter.register('films/(?P<parent_pk>[^/.]+)/votes', VoteViewSet, basename='vote-film')
+voteRouter.register('starships/(?P<parent_pk>[^/.]+)/votes', VoteViewSet, basename='vote-starship')
+
+
 urlpatterns = [
     path('admin/swapi', ImportSwapiView.as_view(), name='import-swapi'),
     path('schema/', SpectacularAPIView.as_view(), name='schema'),
     path('schema/docs/', SpectacularSwaggerView.as_view(url_name='schema'), name='swagger-ui'),
     # path('schema/redoc/', SpectacularRedocView.as_view(url_name='schema'), name='redoc'),
-] + router.urls
+] + router.urls + voteRouter.urls

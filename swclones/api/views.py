@@ -1,12 +1,15 @@
-from rest_framework.viewsets import ModelViewSet
+from django.contrib.contenttypes.models import ContentType
+from rest_framework.viewsets import ModelViewSet, GenericViewSet
+from rest_framework.mixins import ListModelMixin, RetrieveModelMixin, CreateModelMixin, DestroyModelMixin
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework import filters, status
 from django.db import transaction
 from .services import SwapiImporter
-from .models import Film, Character, Starship
-from api.serializers.restapi import CharacterSerializer, FilmSerializer, StarshipSerializer
+from .models import Film, Character, Starship, Vote
+from api.serializers.restapi import CharacterSerializer, FilmSerializer, StarshipSerializer, VoteSerializer
 from django.conf import settings
+import re
 
 
 class ImportSwapiView(APIView):
@@ -76,3 +79,33 @@ class StarshipViewSet(ModelViewSet):
     serializer_class = StarshipSerializer
     filter_backends = [filters.SearchFilter]
     search_fields = ['name']
+
+
+class VoteViewSet(ListModelMixin, RetrieveModelMixin, CreateModelMixin, DestroyModelMixin, GenericViewSet):
+    queryset = Vote.objects.all()
+    serializer_class = VoteSerializer
+    BASENAME_TO_GENERIC_MODEL = re.compile('^vote-(.*)$')
+
+    def get_queryset(self):
+        match = self.BASENAME_TO_GENERIC_MODEL.match(self.basename)
+        model_name = match.group(1)
+        content_type = ContentType.objects.get_by_natural_key('api', model_name)
+        parent_votes = content_type.model_class().objects.get(pk=self.kwargs['parent_pk']).votes.all()
+        return parent_votes
+
+    def create(self, request, *args, **kwargs):
+        match = self.BASENAME_TO_GENERIC_MODEL.match(self.basename)
+        model_name = match.group(1)
+        content_type = ContentType.objects.get_by_natural_key('api', model_name)
+        try:
+            parent_object = content_type.model_class().objects.get(pk=self.kwargs['parent_pk'])
+
+            vote_serializer = VoteSerializer(data=request.data)
+            vote_serializer.is_valid(raise_exception=True)
+
+            vote = Vote(content_object=parent_object, **request.data)
+            vote.save()
+            return Response(vote_serializer.validated_data, status.HTTP_201_CREATED)
+
+        except (Starship.DoesNotExist, Film.DoesNotExist, Character.DoesNotExist) as e:
+            return Response({'detail': e.__str__()}, status.HTTP_201_CREATED)
