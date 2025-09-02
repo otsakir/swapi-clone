@@ -1,5 +1,5 @@
 .venv/
 .idea/
 __pycache__
-swclones/db.sqlite3
-swclones/api/migrations
+# swclones/db.sqlite3
+# swclones/api/migrations
