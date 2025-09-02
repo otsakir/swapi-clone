@@ -42,6 +42,8 @@ class SwapiImporter:
             film = Film(**data_copy)
             film.save()
 
+        return len(validated_films_data)
+
     def fetch_characters(self):
         """Fetch character information from SWAPI and perform initial processing
         Returns:
@@ -72,6 +74,8 @@ class SwapiImporter:
             character = Character(**data_copy)
             character.save()
 
+        return len(validated_characters_data)
+
     def fetch_starships(self):
         """Fetch starship information from SWAPI and perform initial processing
         Returns:
@@ -101,6 +105,8 @@ class SwapiImporter:
             data_copy.pop('pilots')
             starship = Starship(**data_copy)
             starship.save()
+
+        return len(validated_starships_data)
 
     def relate_films_with_characters(self, validated_films_data):
         for validated_film in validated_films_data:
